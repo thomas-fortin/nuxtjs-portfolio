@@ -27,7 +27,7 @@
     "@nuxtjs/firebase": "^6.1.0",
     "firebase": "^7.16.1",
     "lodash": "^4.17.19",
-    "nuxt": "^2.13.0",
+    "nuxt": "^2.18.1",
     "nuxt-i18n": "^6.13.1",
     "vue-scrollto": "^2.18.1",
     "vue-sweetalert2": "^3.0.6"
@@ -40,7 +40,7 @@
     "@nuxtjs/eslint-module": "^2.0.0",
     "@nuxtjs/fontawesome": "^1.1.2",
     "@nuxtjs/stylelint-module": "^4.0.0",
-    "@nuxtjs/tailwindcss": "^2.0.0",
+    "@nuxtjs/tailwindcss": "^6.14.0",
     "@vue/test-utils": "^1.0.3",
     "babel-core": "7.0.0-bridge.0",
     "babel-eslint": "^10.1.0",
@@ -52,7 +52,7 @@
     "lint-staged": "^10.2.11",
     "node-sass": "^4.14.1",
     "sass-loader": "^9.0.2",
-    "stylelint": "^13.6.1",
+    "stylelint": "^17.14.1",
     "stylelint-config-standard": "^20.0.0",
     "vue-jest": "^3.0.4"
   }
